@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Web Highlighter",
+  "version": "1.0",
+  "description": "Highlight text on any webpage",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "all_frames": false
+    }
+  ]
+}
